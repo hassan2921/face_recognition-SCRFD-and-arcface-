@@ -1,0 +1,17 @@
+# Hawk Vision - Face Recognition Module Dependencies
+
+# SCRFD + ArcFace
+insightface>=0.7.3
+
+# CPU ONNX runtime (Surface Pro 9)
+onnxruntime>=1.16.0
+
+# Image processing
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=9.0.0
+
+# utilities
+scipy
+scikit-learn
+tqdm
